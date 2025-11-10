@@ -18,7 +18,7 @@ class _MyHomePageState extends State<MyHomePage> {
 
   final model = GenerativeModel(
     model: 'models/gemini-2.0-flash', // ✅ use correct supported model name
-    apiKey: 'AIzaSyB_4HYY7ZQvW3q6KmeXSAckXQ1RNqWm-Po',
+    apiKey: '-Po',
   );
 
   Future<void> _pickImage() async {
